@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media (min-width: 1024px) {
+  #service-card {
+    @apply w-[25%];
+    @apply max-w-[250px];
+    @apply border-[1px];
+    @apply border-golden;
+    @apply flex;
+    @apply flex-col;
+    @apply justify-between;
+    @apply p-4;
+    @apply items-center;
+    @apply rounded-[6px];
+    @apply transition-colors;
+    @apply ease-in-out;
+    @apply duration-300;
+  }
+
+  #service-card:hover {
+    @apply bg-golden;
+    @apply text-whiteSmoke;
+    @apply transition-colors;
+    @apply ease-in-out;
+    @apply duration-300;
+  }
+
+  #service-card img {
+    @apply mb-10;
+  }
+
+  #service-card h2 {
+    @apply text-sm;
+    @apply font-bold;
+    @apply mb-3;
+  }
+
+  #service-card p {
+    @apply mb-8;
+  }
+
+  #service-card ul {
+    @apply self-start;
+  }
+
+  #service-card ul li {
+    @apply w-full;
+    @apply text-xs;
+    @apply text-left;
+    @apply flex;
+    @apply items-center;
+  }
+
+  #service-card ul li #marker {
+    @apply mr-1;
+    @apply text-[28px];
+    @apply text-redTomato;
+  }
+}
