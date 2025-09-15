@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.service-tab.light {
+    @apply text-black;
+}
+
+.service-tab.dark {
+    @apply text-whiteSmoke;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    max-height: 500px;
+  }
+}
+
+@media (min-width: 300px) and (max-width: 500px) {
+  .service-tab {
+    @apply w-full;
+    @apply p-2;
+    @apply rounded;
+    @apply flex;
+    @apply flex-col; /* Cambiado para manejar el contenido desplegable */
+    @apply border-golden;
+    @apply border;
+    @apply transition-all;
+    @apply duration-300;
+    @apply ease-in-out;
+    @apply mb-4;
+  }
+
+  .service-tab.active {
+    @apply bg-golden;
+    @apply text-whiteSmoke;
+  }
+
+  .service-tab #tab-head {
+    @apply w-full;
+    @apply flex;
+    @apply items-center;
+    @apply gap-x-2;
+    @apply justify-between;
+    @apply overflow-hidden;
+    @apply font-spartan;
+    @apply cursor-pointer;
+  }
+
+  .service-tab #tab-head h2 {
+    @apply font-medium;
+  }
+
+  .service-tab #tab-head #more {
+    @apply text-xs;
+    @apply font-medium;
+    @apply text-golden;
+    @apply underline;
+    @apply transition-colors;
+    @apply duration-300;
+  }
+
+  .service-tab.active #tab-head #more {
+    @apply text-whiteSmoke;
+  }
+
+  .service-tab #tab-content {
+    @apply overflow-hidden;
+    @apply animate-[slideDown_0.3s_ease-out_forwards];
+    @apply pt-4;
+  }
+
+  .service-tab p {
+    @apply mb-2;
+  }
+
+  .service-tab ul {
+    @apply w-full;
+  }
+
+  .service-tab ul li {
+    @apply text-base;
+    @apply flex;
+    @apply items-center;
+  }
+
+  .service-tab ul li #marker {
+    @apply mr-1;
+    @apply text-[28px];
+    @apply text-redTomato;
+    @apply transition-colors;
+    @apply duration-300;
+  }
+
+  .service-tab.active ul li #marker {
+    @apply text-whiteSmoke;
+  }
+}
+
+@media (min-width: 500px) {
+  .service-tab {
+    @apply hidden;
+  }
+}

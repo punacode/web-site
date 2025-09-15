@@ -1,25 +1,18 @@
 "use client";
+import { useTheme } from "@/contexts/themeContext";
 import { Switch } from "@mui/material";
-import React, { useEffect, useState } from "react";
+import React from "react";
 export default function Header() {
-  const [darkMode, setDarkMode] = useState<boolean>(false);
+
+  const {toggleTheme, theme} = useTheme();
 
   const label = { inputProps: { "aria-label": "Switch demo" } };
 
-  useEffect(() => {
-    if (darkMode) {
-      document.body.classList.add("dark");
-      document.body.classList.remove("light");
-    } else {
-      document.body.classList.add("light");
-      document.body.classList.remove("dark");
-    }
-  }, [darkMode]);
 
   return (
-    <header className={`fixed w-full ${darkMode ? "bg-blueDark" : "bg-whiteSmoke"} transition-colors duration-300`}>
-      <nav className="flex w-full py-4 px-10 items-center justify-between">
-        <h1>PUNA CODE</h1>
+    <header className={`fixed w-full ${theme === 'dark' ? "bg-blueDark" : "bg-whiteSmoke"} z-20 top-0 transition-colors duration-300`}>
+      <nav className="flex w-full py-4 px-4 items-center justify-between">
+        <h1 className={theme === 'light' ? "text-black" : "text-whiteSmoke"}>PUNA CODE</h1>
         <span className="flex gap-x-2">
           <svg
             width="30px"
@@ -39,54 +32,54 @@ export default function Header() {
               <path
                 className="transition-colors duration-300"
                 d="M7 3V0H9V3H7Z"
-                fill={darkMode ? "#1C1F24" : "#D2A345"}
+                fill={theme === 'dark' ? "#1C1F24" : "#D2A345"}
               ></path>{" "}
               <path
                 className="transition-colors duration-300"
                 d="M9 13V16H7V13H9Z"
-                fill={darkMode ? "#1C1F24" : "#D2A345"}
+                fill={theme === 'dark' ? "#1C1F24" : "#D2A345"}
               ></path>{" "}
               <path
                 className="transition-colors duration-300"
                 d="M11 8C11 9.65685 9.65685 11 8 11C6.34315 11 5 9.65685 5 8C5 6.34315 6.34315 5 8 5C9.65685 5 11 6.34315 11 8Z"
-                fill={darkMode ? "#1C1F24" : "#D2A345"}
+                fill={theme === 'dark' ? "#1C1F24" : "#D2A345"}
               ></path>{" "}
               <path
                 className="transition-colors duration-300"
                 d="M0 9H3V7H0V9Z"
-                fill={darkMode ? "#1C1F24" : "#D2A345"}
+                fill={theme === 'dark' ? "#1C1F24" : "#D2A345"}
               ></path>{" "}
               <path
                 className="transition-colors duration-300"
                 d="M16 7H13V9H16V7Z"
-                fill={darkMode ? "#1C1F24" : "#D2A345"}
+                fill={theme === 'dark' ? "#1C1F24" : "#D2A345"}
               ></path>{" "}
               <path
                 className="transition-colors duration-300"
                 d="M3.75735 5.17157L1.63603 3.05025L3.05025 1.63603L5.17157 3.75735L3.75735 5.17157Z"
-                fill={darkMode ? "#1C1F24" : "#D2A345"}
+                fill={theme === 'dark' ? "#1C1F24" : "#D2A345"}
               ></path>{" "}
               <path
                 className="transition-colors duration-300"
                 d="M12.2426 10.8284L14.364 12.9497L12.9497 14.364L10.8284 12.2426L12.2426 10.8284Z"
-                fill={darkMode ? "#1C1F24" : "#D2A345"}
+                fill={theme === 'dark' ? "#1C1F24" : "#D2A345"}
               ></path>{" "}
               <path
                 className="transition-colors duration-300"
                 d="M3.05025 14.364L5.17157 12.2426L3.75735 10.8284L1.63603 12.9498L3.05025 14.364Z"
-                fill={darkMode ? "#1C1F24" : "#D2A345"}
+                fill={theme === 'dark' ? "#1C1F24" : "#D2A345"}
               ></path>{" "}
               <path
                 className="transition-colors duration-300"
                 d="M12.9497 1.63604L10.8284 3.75736L12.2426 5.17158L14.364 3.05026L12.9497 1.63604Z"
-                fill={darkMode ? "#1C1F24" : "#D2A345"}
+                fill={theme === 'dark' ? "#1C1F24" : "#D2A345"}
               ></path>{" "}
             </g>
           </svg>
           <Switch
             {...label}
-            checked={darkMode}
-            onChange={() => setDarkMode(!darkMode)}
+            checked={theme === 'dark'}
+            onChange={toggleTheme}
             sx={{
               width: 60,
               height: 31,
@@ -103,14 +96,14 @@ export default function Header() {
                 paddingY: 1,
                 marginY: 0.3,
                 marginLeft: 0.4,
-                backgroundColor: darkMode ? "#233DFF" : "#D2A345",
+                backgroundColor: theme === 'dark' ? "#233DFF" : "#D2A345",
               },
               "& .MuiSwitch-track": {
                 border: 2,
-                borderColor: darkMode ? "#ffffff" : "#000000",
+                borderColor: theme === 'dark' ? "#ffffff" : "#000000",
                 borderRadius: 20,
                 height: 30,
-                backgroundColor: darkMode ? "#1C1F24" : "#ffffff",
+                backgroundColor: theme === 'dark' ? "#1C1F24" : "#ffffff",
                 opacity: 1,
               },
             }}
@@ -119,9 +112,9 @@ export default function Header() {
             width="30px"
             height="30px"
             viewBox="0 0 24.00 24.00"
-            fill={darkMode ? "#1C1F24" : "#F9F9F6"}
+            fill={theme === 'dark' ? "#1C1F24" : "#F9F9F6"}
             xmlns="http://www.w3.org/2000/svg"
-            stroke={darkMode ? "#ffffff" : "#f9f9f6"}
+            stroke={theme === 'dark' ? "#ffffff" : "#f9f9f6"}
             className="transition-colors duration-300"
             strokeWidth="0.552"
           >

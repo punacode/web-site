@@ -2,8 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Alef:wght@400;700&family=League+Spartan:wght@100..900&display=swap');
-
 body {
   @apply w-full;
   @apply overflow-x-hidden;
@@ -12,11 +10,11 @@ body {
 body.dark {
   @apply bg-blueDark;
   @apply transition-colors;
-  @apply duration-300;
+  @apply duration-200;
 }
 
 body.light {
   @apply bg-whiteSmoke;
   @apply transition-colors;
-  @apply duration-300;
+  @apply duration-200;
 }

@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media (min-width: 300px) and (max-width: 768px) {
+  #slogan {
+    @apply absolute;
+    @apply w-[95%];
+    @apply left-1/2;
+    @apply -translate-x-1/2;
+  }
+
+  #slogan h2 {
+    @apply text-center;
+    @apply text-sm;
+  }
+
+  #slogan #btn-container {
+    @apply mt-6;
+    @apply flex-col;
+    @apply gap-y-4;
+    @apply justify-center;
+    @apply items-center;
+  }
+
+  #slogan #btn-container a,
+  #slogan #btn-container button {
+    @apply w-[170px];
+    @apply p-3;
+    @apply rounded-[12px];
+    @apply items-center;
+    @apply font-alef;
+    @apply text-base;
+    @apply text-center;
+    @apply text-whiteSmoke;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  #slogan {
+    @apply absolute;
+    @apply w-[470px];
+    @apply left-1/2;
+    @apply -translate-x-1/2;
+  }
+
+  #slogan h2 {
+    @apply text-center;
+    @apply text-2xl;
+  }
+
+  #slogan #btn-container {
+    @apply mt-6;
+    @apply px-4;
+    @apply gap-x-10;
+    @apply justify-center;
+    @apply items-center;
+  }
+
+  #slogan #btn-container a,
+  #slogan #btn-container button {
+    @apply w-[170px];
+    @apply p-3;
+    @apply rounded-[12px];
+    @apply items-center;
+    @apply font-alef;
+    @apply text-sm;
+    @apply text-center;
+    @apply text-whiteSmoke;
+  }
+}
+
+@media (min-width: 1024px) {
+  #slogan {
+    @apply absolute;
+    @apply left-1/2;
+    @apply bottom-[6rem];
+    @apply -translate-x-1/2;
+    @apply flex;
+    @apply flex-col;
+    @apply justify-center;
+    @apply transform;
+  }
+
+  #slogan h2 {
+    @apply text-2xl;
+  }
+
+  #slogan #btn-container {
+    @apply justify-between;
+    @apply mt-10;
+  }
+
+  #slogan #btn-container a,
+  #slogan #btn-container button {
+    @apply w-[200px];
+    @apply p-3;
+    @apply rounded-[12px];
+    @apply items-center;
+    @apply font-alef;
+    @apply text-sm;
+    @apply text-center;
+    @apply text-whiteSmoke;
+  }
+}

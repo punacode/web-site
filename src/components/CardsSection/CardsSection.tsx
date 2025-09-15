@@ -1,20 +1,27 @@
-import React from 'react'
+import React from "react";
 
-import services from '@/constants/cards'
-import ServiceCard from '../ServiceCard/ServiceCard'
+import services from "@/constants/cards";
+import ServiceCard from "../ServiceCard/ServiceCard";
+import SectionDivider from "../SectionDivider/SectionDivider";
+
+import "./cardsSection.css";
+import ServiceTab from "../ServiceTab/ServiceTab";
+import { TabProvider } from "@/contexts/tabContext";
 
 export default function CardsSection() {
   return (
-    <section className='mt-44'>
-        <article className='flex justify-center font-bold text-center text-xl gap-x-2'>
-            <h1 className='font-alef text-darkGray text-shadow-titleBlack'>NUESTROS</h1>
-            <h1 className='font-alef text-redTomato text-shadow-title'>SERVICIOS</h1>
-        </article>
-        <article className='w-[95%] mt-14 mx-auto flex justify-center gap-x-4'>
-            {services?.map((service, index) => (
-            <ServiceCard key={index} service={service}/>
+    <section id="our-services-section" className="mt-44 items-center">
+      <SectionDivider firstWord="NUESTROS" secondWord="SERVICIOS" />
+      <TabProvider>
+      <article id="cards-container" className="w-[95%] mx-auto">
+        {services?.map((service, index) => (
+          <React.Fragment key={service.name || index}>
+          <ServiceTab service={service} index={index} />
+          <ServiceCard service={service} />
+          </React.Fragment>
         ))}
-        </article>
+      </article>
+      </TabProvider>
     </section>
-  )
+  );
 }

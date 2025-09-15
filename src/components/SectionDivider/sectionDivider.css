@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@taiwlind utilities;
+
+@media (min-width:300px) and (max-width:768px) {
+    #title-divider-container {
+        @apply text-md;
+    }
+}
+
+@media (min-width:768px) {
+    #title-divider-container {
+        @apply text-xl;
+    }
+}

@@ -2,10 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
-@media (min-width: 1024px) {
-  #service-card {
-    @apply w-[25%];
-    @apply max-w-[250px];
+.service-card.light {
+  @apply text-black;
+}
+
+.service-card.dark {
+  @apply text-whiteSmoke;
+}
+
+@media (min-width: 300px) and (max-width: 500px) {
+  .service-card {
+    @apply hidden;
+  }
+}
+
+@media (min-width: 500px) and (max-width: 1024px) {
+  .service-card {
+    @apply w-full;
+    @apply max-w-[220px];
     @apply border-[1px];
     @apply border-golden;
     @apply flex;
@@ -14,38 +28,35 @@
     @apply p-4;
     @apply items-center;
     @apply rounded-[6px];
-    @apply transition-colors;
-    @apply ease-in-out;
+    @apply transition-all;
     @apply duration-300;
   }
 
-  #service-card:hover {
+  .service-card:hover {
     @apply bg-golden;
     @apply text-whiteSmoke;
-    @apply transition-colors;
-    @apply ease-in-out;
-    @apply duration-300;
   }
 
-  #service-card img {
+  .service-card img {
     @apply mb-10;
   }
 
-  #service-card h2 {
+  .service-card h2 {
     @apply text-sm;
+    @apply text-center;
     @apply font-bold;
     @apply mb-3;
   }
 
-  #service-card p {
+  .service-card p {
     @apply mb-8;
   }
 
-  #service-card ul {
+  .service-card ul {
     @apply self-start;
   }
 
-  #service-card ul li {
+  .service-card ul li {
     @apply w-full;
     @apply text-xs;
     @apply text-left;
@@ -53,9 +64,82 @@
     @apply items-center;
   }
 
-  #service-card ul li #marker {
+  .service-card ul li #marker {
     @apply mr-1;
     @apply text-[28px];
     @apply text-redTomato;
+    @apply transition-colors;
+    @apply duration-300;
+  }
+
+  .service-card:hover ul li #marker {
+    @apply transition-colors;
+    @apply duration-300;
+    @apply text-whiteSmoke;
+  }
+}
+
+@media (min-width: 1024px) {
+  .service-card {
+    @apply min-w-[180px];
+    @apply w-full;
+    @apply max-w-[250px];
+    @apply col-span-2;
+    @apply border-[1px];
+    @apply border-golden;
+    @apply flex;
+    @apply flex-col;
+    @apply justify-between;
+    @apply p-4;
+    @apply items-center;
+    @apply rounded-[6px];
+    @apply transition-all;
+    @apply duration-300;
+  }
+
+  .service-card:hover {
+    @apply bg-golden;
+    @apply text-whiteSmoke;
+  }
+
+  .service-card img {
+    @apply mb-10;
+  }
+
+  .service-card h2 {
+    @apply text-sm;
+    @apply text-center;
+    @apply font-medium;
+    @apply mb-3;
+  }
+
+  .service-card p {
+    @apply mb-8;
+  }
+
+  .service-card ul {
+    @apply self-start;
+  }
+
+  .service-card ul li {
+    @apply w-full;
+    @apply text-xs;
+    @apply text-left;
+    @apply flex;
+    @apply items-center;
+  }
+
+  .service-card ul li #marker {
+    @apply mr-1;
+    @apply text-[28px];
+    @apply text-redTomato;
+    @apply transition-colors;
+    @apply duration-300;
+  }
+
+  .service-card:hover ul li #marker {
+    @apply transition-colors;
+    @apply duration-300;
+    @apply text-whiteSmoke;
   }
 }

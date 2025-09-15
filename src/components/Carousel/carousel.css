@@ -1,0 +1,239 @@
+@tailwind base;
+@taiwlind components;
+@tailwind utilities;
+
+@media (min-width: 300px) and (max-width: 500px) {
+  #carousel {
+    @apply h-full;
+    @apply max-w-[400px];
+    @apply flex-col;
+    @apply justify-between;
+    @apply items-center;
+  }
+
+  #carousel picture {
+    @apply aspect-[16/9];
+    @apply w-full;
+  }
+
+  #carousel picture img {
+    @apply w-full;
+    @apply h-full;
+    @apply rounded-t-[12px];
+  }
+
+  #carousel picture #arrows-container {
+    @apply absolute;
+    @apply top-1/2;
+    @apply -translate-y-1/2;
+    @apply right-0;
+    @apply w-full;
+    @apply px-4;
+    @apply mx-auto;
+    @apply flex;
+    @apply justify-between;
+    @apply text-[10px];
+  }
+
+  #carousel picture #arrows-container svg {
+    @apply bg-gray;
+    @apply p-2;
+    @apply shadow-none;
+    @apply w-10;
+    @apply h-10;
+    @apply border-2;
+    @apply rounded-full;
+    @apply text-[60px];
+    @apply text-redTomato;
+  }
+
+  #carousel picture #circle-group {
+    @apply absolute;
+    @apply left-1/2;
+    @apply -translate-x-1/2;
+    @apply items-center;
+    @apply bottom-2;
+    @apply px-3;
+    @apply py-2;
+    @apply bg-black/50;
+  }
+
+  #carousel #project-description {
+    @apply w-full;
+  }
+}
+
+@media (min-width: 500px) and (max-width: 700px) {
+  #carousel {
+    @apply relative;
+    @apply w-full;
+    @apply max-w-[800px];
+    @apply flex-col;
+    @apply overflow-hidden;
+  }
+
+  #carousel picture {
+    @apply flex-shrink-0;
+    @apply w-full;
+    @apply aspect-[16/9];
+    @apply max-h-[250px];
+  }
+
+  #carousel picture img {
+    @apply rounded-none;
+    @apply rounded-t-[12px];
+    @apply w-full;
+    @apply h-full;
+  }
+
+  #carousel picture #arrows-container {
+    @apply absolute;
+    @apply top-1/2;
+    @apply -translate-y-1/2;
+    @apply right-0;
+    @apply w-full;
+    @apply px-4;
+    @apply mx-auto;
+    @apply flex;
+    @apply justify-between;
+    @apply text-[10px];
+  }
+
+  #carousel picture #arrows-container svg {
+    @apply w-[60px];
+    @apply h-[60px];
+    @apply p-4;
+    @apply rounded-full;
+    @apply text-redTomato;
+    @apply hover:cursor-pointer;
+    @apply hover:bg-redTomato;
+    @apply hover:text-whiteSmoke;
+    @apply transition-colors;
+    @apply duration-300;
+  }
+
+  #carousel picture #circle-group {
+    @apply absolute;
+    @apply left-1/2;
+    @apply -translate-x-1/2;
+    @apply items-center;
+    @apply bottom-2;
+    @apply px-3;
+    @apply py-2;
+    @apply bg-black/50;
+  }
+
+  #carousel #project-description {
+    @apply w-full;
+  }
+}
+
+@media (min-width: 700px) {
+  #carousel {
+    @apply w-full;
+    @apply flex-row;
+    @apply max-w-[800px];
+    @apply min-h-[350px];
+    @apply overflow-hidden;
+  }
+
+  #carousel picture {
+    @apply aspect-[16/9];
+    @apply w-[65%];
+    @apply min-h-full;
+  }
+
+  #carousel picture img {
+    @apply rounded-none;
+    @apply min-w-full;
+    @apply min-h-full;
+  }
+
+  #carousel picture #arrows-container {
+    @apply absolute;
+    @apply top-1/2;
+    @apply -translate-y-1/2;
+    @apply right-0;
+    @apply w-full;
+    @apply px-4;
+    @apply mx-auto;
+    @apply flex;
+    @apply justify-between;
+    @apply text-[10px];
+  }
+
+  #carousel picture #arrows-container svg {
+    @apply w-[60px];
+    @apply h-[60px];
+    @apply p-4;
+    @apply rounded-full;
+    @apply text-redTomato;
+    @apply hover:cursor-pointer;
+    @apply hover:bg-redTomato;
+    @apply hover:text-whiteSmoke;
+    @apply transition-colors;
+    @apply duration-300;
+  }
+
+  #carousel picture #circle-group {
+    @apply absolute;
+    @apply left-1/2;
+    @apply -translate-x-1/2;
+    @apply items-center;
+    @apply bottom-2;
+    @apply px-3;
+    @apply py-2;
+    @apply bg-black/50;
+  }
+
+  #carousel #project-description {
+    @apply w-[35%];
+    @apply text-ellipsis;
+  }
+}
+/* 
+
+@media (min-width: 1024px) {
+  #carousel {
+    @apply w-full;
+    @apply max-w-[800px];
+    @apply h-[350px];
+  }
+
+  #carousel picture {
+    @apply w-[65%];
+  }
+
+  #carousel picture img {
+    @apply rounded-l-[12px];
+    @apply w-full;
+    @apply h-full;
+  }
+
+  #carousel picture #arrows-container {
+    @apply absolute;
+    @apply bottom-[40%];
+    @apply w-full;
+    @apply px-4;
+    @apply flex;
+    @apply justify-between;
+    @apply text-[10px];
+  }
+
+  #carousel picture #arrows-container svg {
+    @apply w-[60px];
+    @apply h-[60px];
+    @apply p-4;
+    @apply rounded-full;
+    @apply text-redTomato;
+    @apply hover:cursor-pointer;
+    @apply hover:bg-redTomato;
+    @apply hover:text-whiteSmoke;
+    @apply transition-colors;
+    @apply duration-300;
+  }
+
+  #carousel #project-description {
+    @apply w-[35%];
+  }
+} */

@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media (min-width: 300px) and (max-width: 500px) {
+  #our-services-section {
+    @apply mt-[500px];
+  }
+
+  #cards-container {
+    @apply mt-3;
+    @apply flex;
+    @apply flex-col;
+    @apply gap-y-2;
+    @apply justify-center;
+    @apply items-center;
+  }
+}
+
+@media (min-width: 500px) and (max-width: 1024px) {
+  #our-services-section {
+    @apply mt-[400px];
+  }
+
+  #cards-container {
+    @apply mt-14;
+    @apply flex;
+    @apply flex-wrap;
+    @apply gap-4;
+    @apply justify-center;
+  }
+}
+
+@media (min-width: 1024px) {
+
+    #our-services-section {
+        @apply mt-[400px];
+    }
+
+  #cards-container {
+    @apply mt-14;
+    @apply grid;
+    @apply grid-cols-10;
+    @apply gap-x-2;
+    @apply gap-y-4;
+    @apply justify-items-center;
+  }
+}
