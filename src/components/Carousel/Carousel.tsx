@@ -70,7 +70,7 @@ export default function Carousel({ projects }: CarouselParams) {
       ref={carouselRef}
       className={`${
         theme === "light" ? "shadow-blue bg-gray" : "shadow-white2 bg-deepBlue"
-      } flex mx-auto mb-32 w-[95%] rounded-[12px]`}
+      } flex mx-auto w-[95%] rounded-[12px]`}
       id="carousel"
     >
       <picture className="relative aspect-[16/9]">

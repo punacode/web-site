@@ -85,7 +85,7 @@
     @apply min-w-[180px];
     @apply w-full;
     @apply max-w-[250px];
-    @apply h-[400px];
+    @apply h-[450px];
     @apply border-[1px];
     @apply border-golden;
     @apply flex;
