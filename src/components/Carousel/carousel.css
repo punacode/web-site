@@ -36,12 +36,9 @@
   }
 
   #carousel picture #arrows-container svg {
-    @apply bg-gray;
     @apply p-2;
-    @apply shadow-none;
     @apply w-10;
     @apply h-10;
-    @apply border-2;
     @apply rounded-full;
     @apply text-[60px];
     @apply text-redTomato;
@@ -130,7 +127,7 @@
 
 @media (min-width: 700px) {
   #carousel {
-    @apply w-full;
+    @apply w-[90%];
     @apply flex-row;
     @apply max-w-[800px];
     @apply min-h-[350px];

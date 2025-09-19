@@ -21,15 +21,15 @@ export default function RootLayout({
     <html lang="es" className={`${alef.variable} ${leagueSpartan.variable}`}>
       <head>
         <link rel="icon" href="/puna-icon.ico" type="image/x-icon" />
+        <link rel="preload" as="image" href="/images/home-img-light.png" />
+        <link rel="preload" as="image" href="/images/home-img-dark.png" />
       </head>
-      <body
-        className="antialiased"
-      >
-        <ThemeProvider>
-        <Header />
-        {children}
-        <Footer />
-        </ThemeProvider>
+      <body className="antialiased">
+          <ThemeProvider>
+            <Header />
+            {children}
+            <Footer />
+          </ThemeProvider>
       </body>
     </html>
   );

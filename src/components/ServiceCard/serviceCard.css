@@ -2,26 +2,27 @@
 @tailwind components;
 @tailwind utilities;
 
-.service-card.light {
+#card.light {
   @apply text-black;
 }
 
-.service-card.dark {
+#card.dark {
   @apply text-whiteSmoke;
 }
 
 @media (min-width: 300px) and (max-width: 500px) {
-  .service-card {
+  #card {
     @apply hidden;
   }
 }
 
 @media (min-width: 500px) and (max-width: 1024px) {
-  .service-card {
+  #card {
     @apply w-full;
     @apply max-w-[220px];
     @apply border-[1px];
     @apply border-golden;
+    @apply h-[500px];
     @apply flex;
     @apply flex-col;
     @apply justify-between;
@@ -32,31 +33,31 @@
     @apply duration-300;
   }
 
-  .service-card:hover {
+  #card:hover {
     @apply bg-golden;
     @apply text-whiteSmoke;
   }
 
-  .service-card img {
+  #card img {
     @apply mb-10;
   }
 
-  .service-card h2 {
+  #card h2 {
     @apply text-sm;
     @apply text-center;
     @apply font-bold;
     @apply mb-3;
   }
 
-  .service-card p {
+  #card p {
     @apply mb-8;
   }
 
-  .service-card ul {
+  #card ul {
     @apply self-start;
   }
 
-  .service-card ul li {
+  #card ul li {
     @apply w-full;
     @apply text-xs;
     @apply text-left;
@@ -64,7 +65,7 @@
     @apply items-center;
   }
 
-  .service-card ul li #marker {
+  #card ul li #marker {
     @apply mr-1;
     @apply text-[28px];
     @apply text-redTomato;
@@ -72,7 +73,7 @@
     @apply duration-300;
   }
 
-  .service-card:hover ul li #marker {
+  #card:hover ul li #marker {
     @apply transition-colors;
     @apply duration-300;
     @apply text-whiteSmoke;
@@ -80,48 +81,48 @@
 }
 
 @media (min-width: 1024px) {
-  .service-card {
+  #card {
     @apply min-w-[180px];
     @apply w-full;
     @apply max-w-[250px];
-    @apply col-span-2;
+    @apply h-[400px];
     @apply border-[1px];
     @apply border-golden;
     @apply flex;
     @apply flex-col;
     @apply justify-between;
-    @apply p-4;
+    @apply p-3;
     @apply items-center;
     @apply rounded-[6px];
     @apply transition-all;
     @apply duration-300;
   }
 
-  .service-card:hover {
+  #card:hover {
     @apply bg-golden;
     @apply text-whiteSmoke;
   }
 
-  .service-card img {
-    @apply mb-10;
+  #card img {
+    @apply mb-6;
   }
 
-  .service-card h2 {
+  #card h2 {
     @apply text-sm;
     @apply text-center;
     @apply font-medium;
-    @apply mb-3;
+    @apply mb-2;
   }
 
-  .service-card p {
-    @apply mb-8;
+  #card p {
+    @apply mb-2;
   }
 
-  .service-card ul {
+  #card ul {
     @apply self-start;
   }
 
-  .service-card ul li {
+  #card ul li {
     @apply w-full;
     @apply text-xs;
     @apply text-left;
@@ -129,7 +130,7 @@
     @apply items-center;
   }
 
-  .service-card ul li #marker {
+  #card ul li #marker {
     @apply mr-1;
     @apply text-[28px];
     @apply text-redTomato;
@@ -137,7 +138,7 @@
     @apply duration-300;
   }
 
-  .service-card:hover ul li #marker {
+  #card:hover ul li #marker {
     @apply transition-colors;
     @apply duration-300;
     @apply text-whiteSmoke;

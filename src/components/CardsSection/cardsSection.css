@@ -45,4 +45,8 @@
     @apply gap-y-4;
     @apply justify-items-center;
   }
+
+    #cards-container .service-card {
+    @apply col-span-2;
+  }
 }

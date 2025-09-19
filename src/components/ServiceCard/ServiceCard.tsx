@@ -1,12 +1,18 @@
 "use client";
-import type ServiceCard from "@/types/services.types";
+import type Service from "@/types/services.types";
 import Image from "next/image";
 import React, { useState } from "react";
-import "./serviceCard.css";
 import { useTheme } from "@/contexts/themeContext";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+import "./serviceCard.css";
+
 type ServiceCardParams = {
-  service: ServiceCard;
+  service: Service;
 };
+
+gsap.registerPlugin(ScrollTrigger);
 
 export default function ServiceCard({ service }: ServiceCardParams) {
   const { theme } = useTheme();
@@ -15,7 +21,8 @@ export default function ServiceCard({ service }: ServiceCardParams) {
 
   return (
     <article
-      className={`service-card ${theme === 'light' ? 'light' : 'dark'} shadow-black2`}
+      id="card"
+      className={`${theme === "light" ? "light shadow-black2" : "dark shadow-white2"}`}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
@@ -25,14 +32,8 @@ export default function ServiceCard({ service }: ServiceCardParams) {
         width={80}
         height={80}
       />
-        <h2
-        className="font-spartan"
-      >
-        {service.name}
-      </h2>
-      <p>
-        {service.description}
-      </p>
+      <h2 className="font-spartan">{service.name}</h2>
+      <p>{service.description}</p>
       <ul>
         {service.labels.map((label, index) => (
           <li key={index}>

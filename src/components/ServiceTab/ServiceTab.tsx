@@ -24,7 +24,7 @@ export default function ServiceTab({ service, index }: ServiceTabParams) {
         ${theme === "light" ? "light" : "dark"}
         ${isActive ? "active" : ""}
         transition-all duration-300 ease-in-out
-        shadow-black2
+        w-full
       `}
     >
       <div className="flex items-center gap-4">

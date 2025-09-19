@@ -1,4 +1,4 @@
-type ServiceCard = {
+type Service = {
     name: string;
     img: string;
     hoverImg: string;
@@ -6,4 +6,4 @@ type ServiceCard = {
     labels: string[];
 }
 
-export default ServiceCard;
+export default Service;

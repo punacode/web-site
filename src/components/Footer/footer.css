@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media (min-width: 300px) and (max-width: 500px) {
+    footer {
+        @apply flex;
+        @apply flex-row;
+        @apply flex-wrap;
+        @apply items-center;
+        @apply justify-center;
+        @apply gap-4;
+    }
+
+    footer p {
+        @apply text-center;
+    }
+
+    footer span {
+        @apply self-center;
+    }
+}
+
+@media (min-width: 500px) {
+    footer {
+        @apply flex;
+        @apply flex-row;
+        @apply items-center;
+        @apply justify-between;
+        @apply gap-4;
+    }
+
+    footer p {
+        @apply text-left;
+    }
+}
