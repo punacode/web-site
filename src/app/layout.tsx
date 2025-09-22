@@ -20,7 +20,7 @@ export default function RootLayout({
   return (
     <html lang="es" className={`${alef.variable} ${leagueSpartan.variable}`}>
       <head>
-        <link rel="icon" href="/puna-icon.ico" type="image/x-icon" />
+        <link rel="icon" href="/puna-code-logo.ico" type="image/x-icon" />
         <link rel="preload" as="image" href="/images/home-img-light.png" />
         <link rel="preload" as="image" href="/images/home-img-dark.png" />
       </head>

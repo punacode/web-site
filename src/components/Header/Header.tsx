@@ -1,7 +1,12 @@
 "use client";
 import { useTheme } from "@/contexts/themeContext";
 import { Switch } from "@mui/material";
+import Image from "next/image";
 import React from "react";
+import SwitchMobile from "../SwitchMobile/SwitchMobile";
+
+import './header.css'
+
 export default function Header() {
 
   const {toggleTheme, theme} = useTheme();
@@ -12,8 +17,11 @@ export default function Header() {
   return (
     <header className={`fixed w-full ${theme === 'dark' ? "bg-blueDark" : "bg-whiteSmoke"} z-20 top-0 transition-colors duration-300`}>
       <nav className="flex w-full py-4 px-4 items-center justify-between">
-        <h1 className={theme === 'light' ? "text-black" : "text-whiteSmoke"}>PUNA CODE</h1>
-        <span className="flex gap-x-2">
+        <span id="logo-container" className="flex gap-x-2 items-center">
+            <Image alt="Puna Code" src={theme === 'light' ? "/images/cactus-logo-light.png" : "/images/cactus-logo-dark.png"} width={40} height={40}/>
+            <h1 className={`text-sm ${theme === 'light' ? "text-black" : "text-whiteSmoke"}`}>PUNA CODE</h1>
+        </span>
+        <span id="switch-container" className="flex gap-x-2 items-center">
           <svg
             width="30px"
             height="30px"
@@ -76,8 +84,11 @@ export default function Header() {
               ></path>{" "}
             </g>
           </svg>
-          <Switch
+          <SwitchMobile />
+          <div id="switch">
+            <Switch
             {...label}
+            id="switch"
             checked={theme === 'dark'}
             onChange={toggleTheme}
             sx={{
@@ -91,8 +102,8 @@ export default function Header() {
                 },
               },
               "& .MuiSwitch-thumb": {
-                width: 25,
-                height: 25,
+                width: 24,
+                height: 24,
                 paddingY: 1,
                 marginY: 0.3,
                 marginLeft: 0.4,
@@ -108,6 +119,7 @@ export default function Header() {
               },
             }}
           />
+          </div>
           <svg
             width="30px"
             height="30px"

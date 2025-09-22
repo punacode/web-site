@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media (min-width:300px) and (max-width: 500px) {
+
+    header #logo-container img {
+        @apply hidden;
+    }
+
+    header #switch-container svg {
+        @apply w-5;
+        @apply h-5;
+    }
+
+    header #switch-container #switch {
+        @apply hidden;
+    }
+}
+
+@media (min-width:500px) {
+    header #switch-container #switch-mobile {
+        @apply hidden;
+    }
+}

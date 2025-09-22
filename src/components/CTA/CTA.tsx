@@ -25,7 +25,7 @@ export default function CTA() {
       </h4>
       <div className="flex">
         <p>Teléfono: +99 999 999999</p>
-        <Image src={"/puna-icon.ico"} alt="Puna Code" width={40} height={40} />
+        <Image src={theme === 'light' ? "/puna-icon.ico" : "/puna-icon-dark.ico"} alt="Puna Code" width={40} height={40} />
         <p>Correo: correo@correo.com</p>
       </div>
     </span>
