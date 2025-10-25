@@ -32,7 +32,7 @@ export default function ServiceCard({ service }: ServiceCardParams) {
         width={80}
         height={80}
       />
-      <h2 className="font-spartan">{service.name}</h2>
+      <h2 className="font-spartan font-medium">{service.name}</h2>
       <p>{service.description}</p>
       <ul>
         {service.labels.map((label, index) => (

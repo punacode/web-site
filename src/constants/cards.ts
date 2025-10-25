@@ -1,15 +1,15 @@
 import  ServiceCard  from "@/types/services.types";
 const services: ServiceCard[] = [
   {
-    name: "Desarrollo de software",
-    img: "/icons/software-icon.png",
-    hoverImg: "/icons/software-icon-hover.png",
+    name: "Trabajos digitales",
+    img: "/icons/presentation-icon.png",
+    hoverImg: "/icons/presentation-icon-hover.png",
     description:
-      "Desarrollamos software personalizado que se adapta a las necesidades reales de tu emprendimiento.",
+      "Creamos propuestas y documentos digitales con diseño profesional adaptado a tus necesidades.",
     labels: [
-      "Automatización de tareas",
-      "Aplicaciones móviles",
-      "Aplicaciones de escritorio",
+      "Proyectos emprendedores y educativos",
+      "Presentaciones y propuestas",
+      "Documentación digital",
     ],
   },
   {
@@ -21,30 +21,30 @@ const services: ServiceCard[] = [
     labels: ["Diseño UI/UX", "Branding", "Diseño Web"],
   },
   {
-    name: "Marketing y SEO",
-    img: "/icons/marketing-icon.png",
-    hoverImg: "/icons/marketing-icon-hover.png",
+    name: "Tarjetas Web para eventos",
+    img: "/icons/card-icon.png",
+    hoverImg: "/icons/card-icon-hover.png",
     description:
-      "Con estrategias de marketing digital, llevamos tu negocio a crecer más allá de lo que imaginabas.",
+      "Diseñamos tarjetas digitales interactivas para tus momentos más importantes.",
     labels: [
-      "Creación de contenido",
-      "Campaña de publicidad",
-      "Posicionamiento",
+      "Casamientos",
+      "Cumpleaños",
+      "Bautismo y otros",
     ],
   },
   {
     name: "Community Managment",
     img: "/icons/cm-icon.png",
     hoverImg: "/icons/cm-icon-hover.png",
-    description: "Damos voz a tu emprendimiento en redes sociales para que conecte con las personas que más importan.",
+    description: "Damos voz a tu emprendimiento en redes sociales para que conecte con las personas.",
     labels: ["Atención digital", "Estrategias de crecimiento", "Análisis de métricas"]
   },
   {
-    name: "Desarrollo Web",
+    name: "Software orientado a Web",
     img: "/icons/web-icon.png",
     hoverImg: "/icons/web-icon-hover.png",
-    description: "Construimos páginas web que trabajan por tu negocio día y noche, generando confianza y nuevas oportunidades.",
-    labels: ["E-commerce", "Sitio web", "Diseño responsive"]
+    description: "Desarrollamos software personalizado que se adapta a las necesidades reales de tu emprendimiento.",
+    labels: ["E-commerce", "App movil", "Diseño responsive"]
   },
 ];
 

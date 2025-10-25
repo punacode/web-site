@@ -23,6 +23,8 @@
   }
 
   #cards-container {
+    @apply w-[90%];
+    @apply mx-auto;
     @apply mt-14;
     @apply flex;
     @apply flex-wrap;

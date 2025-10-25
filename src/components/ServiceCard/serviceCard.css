@@ -45,7 +45,6 @@
   #card h2 {
     @apply text-sm;
     @apply text-center;
-    @apply font-bold;
     @apply mb-3;
   }
 
@@ -59,6 +58,7 @@
 
   #card ul li {
     @apply w-full;
+    @apply mb-2;
     @apply text-xs;
     @apply text-left;
     @apply flex;
@@ -85,7 +85,7 @@
     @apply min-w-[180px];
     @apply w-full;
     @apply max-w-[250px];
-    @apply h-[450px];
+    @apply h-[480px];
     @apply border-[1px];
     @apply border-golden;
     @apply flex;
@@ -110,12 +110,13 @@
   #card h2 {
     @apply text-sm;
     @apply text-center;
-    @apply font-medium;
     @apply mb-2;
   }
 
   #card p {
+    @apply w-full;
     @apply mb-2;
+    @apply text-base;
   }
 
   #card ul {
@@ -124,6 +125,7 @@
 
   #card ul li {
     @apply w-full;
+    @apply my-1;
     @apply text-xs;
     @apply text-left;
     @apply flex;

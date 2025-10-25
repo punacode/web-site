@@ -5,10 +5,11 @@ import { Project } from "@/types/projects.types";
 const projects : Project[] = [
   {
     id: 0,
-    name: "Proyecto 1",
+    name: "Academía Lumina",
     description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Unde praesentium tempora veritatis excepturi officiis, et voluptas velit sint, necessitatibus vitae deserunt mollitia culpa quod quis tenetur provident, vel adipisci sit.",
-    img: "/images/projects-placeholder-2.png"
+      "Brindamos formación en distintas aplicaciones y programas, tanto de celular como de computadora, para que domines la tecnología a tu ritmo virtual y presencial.",
+      labels: ["Herramientas digitales", "Aplicaciones Móviles", "Programas de PC"],
+    img: "/images/lumina-2.png"
   },
   {
     id: 1,
