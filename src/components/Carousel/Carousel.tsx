@@ -85,8 +85,8 @@ export default function Carousel({ projects }: CarouselParams) {
           <FaArrowLeft
             className={`${
               theme === "light"
-                ? "bg-whiteSmoke shadow-black2"
-                : "bg-blueDark shadow-white2"
+                ? "bg-whiteSmoke shadow-black"
+                : "bg-blueDark shadow-white"
             }`}
             onMouseDown={(e) => e.preventDefault()}
             onClick={() => prevProject()}
@@ -133,7 +133,7 @@ export default function Carousel({ projects }: CarouselParams) {
           {projects[page].description}
         </p>
         <Link
-          href={"#"}
+          href={projects[page].link}
           className="w-[150px] text-sm rounded-[6px] p-3 text-whiteSmoke font-bold font-alef self-center bg-redTomato shadow-tomato hover:bg-redTomatoHover hover:shadow-tomatoHover"
         >
           Visitar

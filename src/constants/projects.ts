@@ -5,20 +5,13 @@ import { Project } from "@/types/projects.types";
 const projects : Project[] = [
   {
     id: 0,
-    name: "Academía Lumina",
+    name: "Cirugía de Mano Salta",
     description:
-      "Brindamos formación en distintas aplicaciones y programas, tanto de celular como de computadora, para que domines la tecnología a tu ritmo virtual y presencial.",
-      labels: ["Herramientas digitales", "Aplicaciones Móviles", "Programas de PC"],
-    img: "/images/lumina-2.png"
-  },
-  {
-    id: 1,
-    name: "Proyecto 2",
-    description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit.",
-    img: "/images/projects-placeholder.png"
-  },
-  
+      "Sitio web personal del doctor Fernando Juarez Cesca con un formulario de autodiagnostico para que reconozcas que afección puedes estar padeciendo",
+      labels: ["Landing Page", "Diseño Responsive"],
+    img: "/images/mano_salta.webp",
+    link: "https://www.cirugiademanosalta.com"
+  }
 ];
 
 export default projects;

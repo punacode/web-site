@@ -4,4 +4,5 @@ export type Project = {
     description: string;
     labels?: string[];
     img: string;
+    link: string;
 }

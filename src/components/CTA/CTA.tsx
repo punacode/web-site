@@ -24,9 +24,9 @@ export default function CTA() {
         etapa y soporte post-proyecto para que nunca quedes solo.
       </h4>
       <div className="flex">
-        <p>Teléfono: +99 999 999999</p>
+        <p>Teléfono: +54 387 5905616</p>
         <Image src={theme === 'light' ? "/puna-icon.ico" : "/puna-icon-dark.ico"} alt="Puna Code" width={40} height={40} />
-        <p>Correo: correo@correo.com</p>
+        <p>Correo: punacode.ar@gmail.com</p>
       </div>
     </span>
   );
