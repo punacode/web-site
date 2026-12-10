@@ -9,7 +9,7 @@ export default function HomeImg() {
   const { theme } = useTheme();
 
   return (
-    <section>
+    <section className="relative">
           <picture
             id="homeImg-container"
             className={`aspect-[16/9] relative z-0 transition-opacity duration-100 `}
