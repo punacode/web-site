@@ -74,7 +74,8 @@
   #slogan {
     @apply absolute;
     @apply left-1/2;
-    @apply bottom-[6rem];
+    @apply top-full;
+    @apply mt-6;
     @apply -translate-x-1/2;
     @apply flex;
     @apply flex-col;
